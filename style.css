@@ -1,0 +1,78 @@
+/* Variables CSS (Requisito 23) */
+:root {
+    --color-primario: #2c3e50;
+    --color-secundario: #3498db;
+    --color-acento: #e74c3c; /* Contraste para el footer */
+    --fuente-principal: 'Roboto', sans-serif;
+}
+
+/* Estilos Generales */
+body {
+    font-family: var(--fuente-principal); /* Requisito 22 */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header Centrado (Requisito 17) */
+header {
+    background-color: var(--color-primario);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Menú Horizontal (Requisito 18) */
+nav {
+    background-color: var(--color-secundario);
+}
+
+nav ul {
+    list-style: none;
+    display: flex; /* Flexbox para el menú */
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+}
+
+/* CSS Grid para Main (Requisito 19) */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 secciones iguales */
+    gap: 20px;
+    padding: 20px;
+    min-height: 300px;
+}
+
+section {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Footer con Contraste (Requisito 20) */
+footer {
+    background-color: var(--color-acento);
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+footer a { color: white; }
+
+/* Media Queries para Celular (Requisito 24) */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr; /* En celular, una sola columna */
+    }
+    
+    nav ul {
+        flex-direction: column; /* Menú vertical en móvil */
+        text-align: center;
+    }
+}
